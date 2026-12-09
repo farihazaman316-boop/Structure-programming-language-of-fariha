@@ -1,0 +1,44 @@
+Example-01:
+
+#include <stdio.h>
+
+int main() {
+   printf("Hello World!");
+   return 0;
+
+}
+
+Example-02:
+
+#include <stdio.h>
+
+int main() {
+   printf("Hello World!");
+   return 0;
+
+}
+
+Example-03:
+
+// Declare a variable
+int myNum;
+
+
+// Assign a value later
+myNum = 15;
+
+Example-04:
+
+// Create variables
+int myNum = 5;             // 
+integer (whole number)
+float myFloatNum = 5.99;   // 
+floating point number
+char myLetter = 'D';       // 
+character 
+
+
+// Print variables
+printf("%d\n", myNum);
+printf("%f\n", myFloatNum);
+printf("%c\n", myLetter);
